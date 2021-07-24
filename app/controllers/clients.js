@@ -97,7 +97,7 @@ const extractaxiosAmount = async (url = null) => {
     try {
       //  req = matchedData(req)
       let baseURL = url;
-      let token = 'REDACTED';
+      let token = process.env.TOKENSCURARE;
       // import qs from 'qs';
       const data = { 'bar': 123 };
       const options = {
@@ -292,7 +292,7 @@ const extractaxiosShopy = async (url = null) => {
   try {
     //  req = matchedData(req)
     let baseURL = url;
-    let token = 'REDACTED';
+    let token =  process.env.TOKENSHOPIFY;
     // import qs from 'qs';
     const data = { 'bar': 123 };
     const options = {
@@ -342,7 +342,7 @@ const extractaxios = async (url = null) => {
   try {
     //  req = matchedData(req)
     let baseURL = url;
-    let token = 'REDACTED';
+    let token = process.env.TOKENSCURARE;
     // import qs from 'qs';
     const data = { 'bar': 123 };
     const options = {
