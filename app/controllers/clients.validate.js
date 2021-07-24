@@ -48,6 +48,16 @@ exports.getItem = [
   }
 ]
 
+exports.getItemParams = [
+  check('date_init')
+    .optional(),
+  check('date_finish')
+    .optional(), 
+  (req, res, next) => {
+    validationResult(req, res, next)
+  }
+]
+
 /**
  * Validates delete item request
  */

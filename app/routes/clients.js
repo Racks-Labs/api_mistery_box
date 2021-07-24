@@ -67,7 +67,7 @@ router.get(
   // requireAuth,
   // AuthController.roleAuthorization(['admin']),
   trimRequest.all,
-  // validate.getItem,
+  validate.getItemParams,
   controller.GetDataApsquarespace
 )
 
